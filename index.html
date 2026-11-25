@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>매일 단어</title>
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#121316" media="(prefers-color-scheme: dark)">
+<meta name="description" content="하루 30분, 일본어·영어 단어와 RC 실전 문제를 복습 주기에 맞춰 공부하는 앱">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700;900&family=Noto+Sans+KR:wght@400;500;700;900&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-lang="jp">
+<header class="top">
+<h1>매일 <i>단어</i></h1>
+<div class="seg" role="group" aria-label="언어 선택"><button data-a="lang" data-v="jp">일본어</button><button data-a="lang" data-v="en">영어</button></div>
+</header>
+<main id="main"><div class="empty"><p>불러오는 중…</p></div></main>
+<nav id="nav"><button data-a="go" data-v="home">홈</button><button data-a="startses" data-v="session">오늘 학습</button><button data-a="go" data-v="quiz">퀴즈</button><button data-a="go" data-v="book">단어장</button></nav>
+<div id="toast" role="status"></div>
+<script src="app.js"></script>
+</body>
+</html>
